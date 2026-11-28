@@ -4,7 +4,7 @@
     "url": "https://51-255-198-82.sslip.io/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/51-255-198-82.sslip.io.ico",
     "slug": "ithila-app",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -15,6 +15,8 @@
     "timeWeek": 422,
     "timeMonth": 537,
     "timeYear": 537,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-11-28": 0
+    }
   }
 ]
