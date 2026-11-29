@@ -4,8 +4,12 @@ owner: ithila-ai
 repo: status
 
 sites:
+  # The name stays "Ithila app": Upptime keys history and the open downtime issue on it, so the first green run closes that issue.
   - name: Ithila app
-    url: https://51-255-198-82.sslip.io/healthz
+    url: https://ithila.ithila.app/healthz
+    expectedStatusCodes: [200]
+  - name: Website
+    url: https://ithila.com/
     expectedStatusCodes: [200]
 
 assignees:
