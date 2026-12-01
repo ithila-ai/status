@@ -8,6 +8,8 @@ sites:
   - name: Ithila app
     url: https://ithila.ithila.app/healthz
     expectedStatusCodes: [200]
+    # /healthz answers 200 itself. Upptime follows up to 3 redirects by default, so a redirect to a sign-in page would read as up.
+    maxRedirects: 0
   - name: Website
     url: https://ithila.com/
     expectedStatusCodes: [200]
